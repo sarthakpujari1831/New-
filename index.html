@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Johnson - Full Stack Developer</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">AJ</div>
+      <div class="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item active" onclick="openTab('home')">Home</li>
+          <li class="nav-item" onclick="openTab('about')">About</li>
+          <li class="nav-item" onclick="openTab('experience')">Experience</li>
+          <li class="nav-item" onclick="openTab('projects')">Projects</li>
+          <li class="nav-item" onclick="openTab('skills')">Skills</li>
+          <li class="nav-item" onclick="openTab('contact')">Contact</li>
+          <div class="indicator"></div>
+        </ul>
+        <button class="theme-btn" onclick="toggleTheme()">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- HOME SECTION -->
+    <section id="home" class="tab-content active">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="hero-subtitle">Full Stack Developer</div>
+            <h1>Hi, I'm <span class="highlight">Alex Johnson</span></h1>
+            <p class="hero-description">
+              Senior Full Stack Developer with 5+ years of experience building scalable web applications. 
+              Specialized in React, Node.js, and cloud technologies. Passionate about clean code and user experience.
+            </p>
+            <div class="cta-buttons">
+              <button class="btn btn-primary" onclick="openTab('projects')">
+                <i class="fas fa-folder"></i> View My Work
+              </button>
+              <button class="btn btn-secondary" onclick="openTab('contact')">
+                <i class="fas fa-envelope"></i> Get In Touch
+              </button>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item">
+                <div class="stat-number">5+</div>
+                <div class="stat-label">Years Experience</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">30+</div>
+                <div class="stat-label">Projects Completed</div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-number">20+</div>
+                <div class="stat-label">Happy Clients</div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="visual-wrapper">
+              <div class="floating-card">
+                <div class="code-block">&lt;/&gt;</div>
+                <div class="card-label">WEB DEVELOPER</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="tab-content">
+      <div class="container">
+        <h2 class="section-heading">About Me</h2>
+        <div class="about-wrapper">
+          <div>
+            <p>
+              I'm a passionate full-stack developer dedicated to creating intuitive and efficient digital solutions. 
+              With a strong foundation in both frontend and backend technologies, I bring ideas to life through clean, 
+              maintainable code and user-centric design.
+            </p>
+            <p style="margin-top: 20px;">
+              My journey in tech started with a curiosity about how things work. Over the past 5+ years, 
+              I've had the privilege of working with diverse teams, solving complex problems, and continuously 
+              learning new technologies to stay ahead in this ever-evolving field.
+            </p>
+          </div>
+          <div>
+            <p>
+              I believe in the power of collaboration and communication. Whether working solo or as part of a team, 
+              I'm committed to delivering high-quality solutions that exceed expectations. My approach combines 
+              technical expertise with creative thinking to produce outstanding results.
+            </p>
+            <p style="margin-top: 20px;">
+              When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, 
+              or sharing knowledge with the developer community. I'm always excited about new challenges and opportunities 
+              to grow.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE SECTION -->
+    <section id="experience" class="tab-content">
+      <div class="container">
+        <h2 class="section-heading">Professional Experience</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <h3>Senior Full Stack Developer</h3>
+            <div class="company">TechCorp Solutions | 2021 - Present</div>
+            <p>
+              Led development of enterprise-level applications serving 500K+ users. Architected microservices 
+              infrastructure and mentored junior developers in best practices.
+            </p>
+            <div class="tech-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>AWS</span>
+              <span>Docker</span>
+              <span>PostgreSQL</span>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <h3>Full Stack Developer</h3>
+            <div class="company">Digital Innovations Inc | 2019 - 2021</div>
+            <p>
+              Developed and maintained multiple SaaS applications. Implemented responsive UI designs and 
+              optimized backend performance, resulting in 40% improvement in load times.
+            </p>
+            <div class="tech-tags">
+              <span>Vue.js</span>
+              <span>Python</span>
+              <span>MongoDB</span>
+              <span>AWS Lambda</span>
+              <span>GraphQL</span>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <h3>Junior Developer</h3>
+            <div class="company">StartUp Studios | 2018 - 2019</div>
+            <p>
+              Started my professional journey building web applications from scratch. Learned agile methodologies 
+              and collaborated with cross-functional teams to deliver projects on schedule.
+            </p>
+            <div class="tech-tags">
+              <span>JavaScript</span>
+              <span>HTML/CSS</span>
+              <span>Node.js</span>
+              <span>MySQL</span>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="tab-content">
+      <div class="container">
+        <h2 class="section-heading">Featured Projects</h2>
+        <div class="projects-grid">
+          <div class="project-card reveal">
+            <h3>E-Commerce Platform</h3>
+            <p>
+              A full-featured e-commerce platform with product catalog, shopping cart, and payment integration. 
+              Implemented real-time inventory management and order tracking system.
+            </p>
+            <div class="tech-tags">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Stripe API</span>
+              <span>PostgreSQL</span>
+            </div>
+            <a href="#" class="card-link">View Project →</a>
+          </div>
+
+          <div class="project-card reveal">
+            <h3>Task Management App</h3>
+            <p>
+              A collaborative task management application with real-time updates, team collaboration features, 
+              and advanced filtering. Deployed on cloud infrastructure for 99.9% uptime.
+            </p>
+            <div class="tech-tags">
+              <span>React</span>
+              <span>Firebase</span>
+              <span>WebSocket</span>
+              <span>Tailwind CSS</span>
+            </div>
+            <a href="#" class="card-link">View Project →</a>
+          </div>
+
+          <div class="project-card reveal">
+            <h3>Analytics Dashboard</h3>
+            <p>
+              A comprehensive analytics dashboard displaying real-time data visualization and business intelligence. 
+              Features interactive charts and exportable reports for data-driven decisions.
+            </p>
+            <div class="tech-tags">
+              <span>Vue.js</span>
+              <span>D3.js</span>
+              <span>Python</span>
+              <span>MongoDB</span>
+            </div>
+            <a href="#" class="card-link">View Project →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="tab-content">
+      <div class="container">
+        <h2 class="section-heading">Skills & Expertise</h2>
+        <div class="skills-wrapper">
+          <div class="skill-column">
+            <h4>Frontend</h4>
+            <ul>
+              <li><i class="fas fa-check"></i> React & React Hooks</li>
+              <li><i class="fas fa-check"></i> Vue.js</li>
+              <li><i class="fas fa-check"></i> HTML5 & CSS3</li>
+              <li><i class="fas fa-check"></i> JavaScript (ES6+)</li>
+              <li><i class="fas fa-check"></i> Responsive Design</li>
+              <li><i class="fas fa-check"></i> Tailwind CSS</li>
+            </ul>
+          </div>
+
+          <div class="skill-column">
+            <h4>Backend</h4>
+            <ul>
+              <li><i class="fas fa-check"></i> Node.js & Express</li>
+              <li><i class="fas fa-check"></i> Python & Django</li>
+              <li><i class="fas fa-check"></i> REST APIs</li>
+              <li><i class="fas fa-check"></i> GraphQL</li>
+              <li><i class="fas fa-check"></i> Microservices</li>
+              <li><i class="fas fa-check"></i> Database Design</li>
+            </ul>
+          </div>
+
+          <div class="skill-column">
+            <h4>Tools & Technologies</h4>
+            <ul>
+              <li><i class="fas fa-check"></i> AWS (EC2, S3, Lambda)</li>
+              <li><i class="fas fa-check"></i> Docker & Kubernetes</li>
+              <li><i class="fas fa-check"></i> Git & Version Control</li>
+              <li><i class="fas fa-check"></i> CI/CD Pipeline</li>
+              <li><i class="fas fa-check"></i> MongoDB & PostgreSQL</li>
+              <li><i class="fas fa-check"></i> Agile & Scrum</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="tab-content">
+      <div class="container">
+        <h2 class="section-heading">Get In Touch</h2>
+        <p class="contact-intro">
+          I'm always interested in hearing about new projects and opportunities. 
+          Feel free to reach out through any of the channels below!
+        </p>
+        <div class="contact-links">
+          <a href="mailto:alex.johnson@email.com" class="contact-link">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="contact-link">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com" target="_blank" class="contact-link">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+          </a>
+          <a href="tel:+1234567890" class="contact-link">
+            <i class="fas fa-phone"></i>
+            <span>Phone</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2024 Alex Johnson. Built with <i class="fas fa-heart"></i> and modern web technologies.</p>
+      <div class="social-links">
+        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+        <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
